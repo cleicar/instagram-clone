@@ -1,0 +1,15 @@
+<% if @stories.any? %>
+  <section class="mb-4 border-b border-neutral-200 py-4">
+    <div class="flex gap-4 overflow-x-auto pb-1">
+      <% @stories.each do |story| %>
+        <%= render "stories/story", story: story %>
+      <% end %>
+    </div>
+  </section>
+<% end %>
+
+<section>
+  <% @posts.each do |post| %>
+    <%= render "posts/post", post: post %>
+  <% end %>
+</section>
